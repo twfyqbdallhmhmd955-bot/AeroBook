@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "WinFormsApp2\\WinFormsApp2.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "AeroBook.Server\\AeroBook.Server.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

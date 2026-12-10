@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="DatabaseForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form1.Features.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="LoginPage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="HomePage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="BookingPage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="PassengerPage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="PaymentPage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="SummaryPage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="StatsPage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="TopBar.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="DbBookingsTab.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="DbNewBookingTab.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="DbReportsTab.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="LiveServerForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

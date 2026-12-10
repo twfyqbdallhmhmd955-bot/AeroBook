@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<OutputType>WinExe</OutputType>
+		<TargetFramework>net8.0-windows</TargetFramework>
+		<RuntimeIdentifier>win-x64</RuntimeIdentifier>
+		<Nullable>enable</Nullable>
+		<UseWindowsForms>true</UseWindowsForms>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<AssemblyName>AeroBook</AssemblyName>
+		<RootNamespace>WinFormsApp2</RootNamespace>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Microsoft.Data.SqlClient" Version="5.2.2" />
+	</ItemGroup>
+
+	<!-- The network protocol is shared with the AeroBook.Server project -->
+	<ItemGroup>
+		<Compile Include="..\Shared\Protocol.cs" Link="Net\Protocol.cs" />
+	</ItemGroup>
+
+</Project>

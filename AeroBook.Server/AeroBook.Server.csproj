@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<OutputType>WinExe</OutputType>
+		<TargetFramework>net8.0-windows</TargetFramework>
+		<Nullable>disable</Nullable>
+		<UseWindowsForms>true</UseWindowsForms>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<RootNamespace>AeroBook.Server</RootNamespace>
+		<AssemblyName>AeroBook.Server</AssemblyName>
+	</PropertyGroup>
+
+	<!-- The network protocol is shared with the AeroBook client (WinFormsApp2) -->
+	<ItemGroup>
+		<Compile Include="..\Shared\Protocol.cs" Link="Core\Protocol.cs" />
+	</ItemGroup>
+
+</Project>
